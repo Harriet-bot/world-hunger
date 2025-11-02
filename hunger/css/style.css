@@ -1,0 +1,239 @@
+* { 
+    position: relative;
+    margin: 10px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: limegreen;
+
+}
+body{
+    background-color: lightblue;
+    padding: 55px;
+}
+.logo,.content {
+    display: flex;
+    padding: 30px;
+    background-color: green;
+    margin: 10px 0 10px 0;
+    font-family: courier;
+    color: white;
+    text-align: center;
+}
+.logo img {
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    margin: auto;
+
+}
+.logo a,.content a {
+    text-decoration: none;
+    text-align: center;
+    margin: auto;
+    border-style: none;
+    border-width: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: black;
+    padding: 15px;
+    background: none;
+}
+.heading {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    justify-content: center;
+    font-weight: bold;
+    text-align: center;
+    font-style: italic;
+    background-color: lightblue;
+
+}
+.details {
+    margin: auto;
+    line-height: 20px;  
+}
+.form input{
+    display: block;
+    margin: 20px 0 20px 0;
+    text-align: left;
+    background-color: azure;
+    padding: 20px 10px;
+    width: 50%;
+    border-radius: 20px;
+    color: black;
+}
+.contact{
+    text-align: left;
+}
+.content img {
+    border-radius: 200%;
+    margin: auto;
+    box-shadow: black;
+    justify-content: left;
+    width: 70px;
+    height: 70px;
+}
+.form label {
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+
+}
+.form textarea {
+    display: block;
+    background-color: azure;
+    padding: 20px 10px;
+    width: 30%;
+    border-radius: 20px;
+}
+.form button {
+    background-color: cadetblue;
+    color: black;
+    border-radius: 20px;
+    margin: 20px 20px;
+    cursor: pointer;
+    box-shadow: 20px;
+    transition: none;
+    font-family: Georgia;
+    font-size: 15px;
+    font-weight: 10%;
+    height: 20%;
+    width: auto;
+    padding: 15px 40px;
+    border: 1px solid grey;
+}
+.contact-info address {
+    float: center;
+    line-height: 1.5;
+    color: rgb(0, 255, 13);
+
+}
+.contact-info a {
+    color: rgb(0, 110, 255);
+    text-decoration: none;
+}
+.footer p {
+    line-height: 1.5;
+    text-align: center;
+    justify-content: center;
+    height: 70%;
+    width: 95%;
+    color: black;
+    padding: 30px 20 30px 20;
+    margin: 20px 30px 20px 0;
+}
+.footer a{
+    text-decoration: none;
+    padding: 20px;
+}
+.right  H4,.right p,.right h5,.right a,.center p,.center h5,.center h4,.center a,.width h4,.width h5,.width p,.width a {
+    background-color: #f0f0f0;
+    line-height: 1.2;
+    color: midnightblue;
+}
+.none {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.none div{
+    display: column;
+    width: 30%;
+    max-width: 100%;
+    text-align: center;
+    height: 40%;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+.none img {
+width: 50%;
+height: 50%;
+border-radius: 1000px;
+max-width: 100%;
+height: auto;
+}
+.center button,.width button,.right button {
+    border-radius: 20px;
+    padding: 10px;
+}
+.center button a,.width button a,.right button a {
+    text-decoration: none;
+    background-color: grey;
+    color: rgb(152, 251, 185);
+}
+.end  {
+    background-color: green;
+    padding: 10px;
+    text-align: center;
+    line-height: 1.5;
+}
+.end h4,.end a {
+    background-color: green;
+    color: white;
+}
+.end a {
+    text-decoration: none;
+    margin: 50px;
+}
+.object {
+    color: palevioletred;
+    display: block;
+    line-height: 1.5;
+}
+.visit {
+    text-align: center;
+    background-color: green;
+    padding: 20px;
+
+}
+::placeholder {
+    color: #a0a0a0b9;
+    font-size: 1em;
+    font-style: italic;
+    font-weight: bold;
+    opacity: 2;
+}
+/*Responsive design*/
+@media(max-width: 900px) {
+    section {
+        margin: 0px;
+        padding: 10px;
+    }
+  .form input {
+    width: 87%;
+    height: 80%;
+    padding: 20px;
+  }
+  .form textarea {
+    width: 85%;
+    padding: 15px;
+    margin: 50px;
+  }
+  .none {
+    display: grid;
+    text-align: center;
+
+}
+.none div{
+    height: 90%;
+    width: 100%;
+    margin-bottom: 11%;
+
+}
+.video video{
+    width: 320px;
+    height: auto;
+}
+.content{
+    padding: 20px;
+    width: 85%;
+    margin: 30px 30px;
+}
+.content a{
+    padding: 7px;
+}
+.logo {
+    padding: 20px;
+    margin: 30px 30px;
+}
+}
